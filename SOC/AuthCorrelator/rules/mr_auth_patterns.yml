@@ -1,0 +1,98 @@
+title: 'Серия неудачных входов'
+id: '8dbe808c-941e-43ee-9c21-000000000011'
+name: password_guessing
+taxonomy: authcorrelator
+description: 'Несколько отказов для одной учётной записи с одного источника за короткий период.'
+level: medium
+tags:
+    - attack.credential_access
+    - attack.t1110.001
+correlation:
+    type: event_count
+    rules: [auth_failure]
+    group-by: [hostname, platform, service, username, source_ip]
+    timespan: 1m
+    condition:
+        gte: 5
+---
+title: 'Отказы по нескольким учётным записям с одного источника'
+id: '8dbe808c-941e-43ee-9c21-000000000012'
+name: multiple_accounts_from_source
+taxonomy: authcorrelator
+description: 'Подозрительная активность с признаками, общими для Password Spraying и Credential Stuffing.'
+level: medium
+tags:
+    - attack.credential_access
+    - attack.t1110.003
+    - attack.t1110.004
+correlation:
+    type: value_count
+    rules: [auth_failure]
+    group-by: [hostname, platform, service, source_ip]
+    timespan: 2m
+    condition:
+        field: username
+        gte: 4
+---
+title: 'Неудачные входы для последовательности'
+id: '8dbe808c-941e-43ee-9c21-000000000013'
+name: failures_before_success
+taxonomy: authcorrelator
+correlation:
+    type: event_count
+    rules: [auth_failure]
+    group-by: [hostname, platform, service, username, source_ip]
+    timespan: 2m
+    condition:
+        gte: 4
+---
+title: 'Успешный вход после серии отказов'
+id: '8dbe808c-941e-43ee-9c21-000000000014'
+name: success_after_failures
+taxonomy: authcorrelator
+description: 'Успешный вход после требуемой серии отказов для того же хоста, сервиса, пользователя и IP.'
+level: high
+tags:
+    - attack.credential_access
+    - attack.t1110.001
+    - attack.t1078
+correlation:
+    type: temporal_ordered
+    rules: [failures_before_success, auth_success]
+    group-by: [hostname, platform, service, username, source_ip]
+    timespan: 3m
+---
+title: 'Серия неудачных входов в расширенном окне'
+id: '8dbe808c-941e-43ee-9c21-000000000015'
+name: repeated_failures_long_window
+taxonomy: authcorrelator
+description: 'Повторяющиеся отказы одной учётной записи с одного источника в расширенном окне.'
+level: medium
+tags:
+    - attack.credential_access
+    - attack.t1110.001
+correlation:
+    type: event_count
+    rules: [auth_failure]
+    group-by: [hostname, platform, service, username, source_ip]
+    timespan: 15m
+    condition:
+        gte: 5
+---
+title: 'Неудачные входы одной учётной записи с разных источников'
+id: '8dbe808c-941e-43ee-9c21-000000000016'
+name: failures_from_multiple_sources
+taxonomy: authcorrelator
+description: 'Отказы одной учётной записи с нескольких известных IP-адресов.'
+level: medium
+tags:
+    - attack.credential_access
+    - attack.t1110.001
+correlation:
+    type: value_count
+    rules: [auth_failure]
+    group-by: [hostname, platform, service, username]
+    timespan: 2m
+    condition:
+        field: source_ip
+        gte: 4

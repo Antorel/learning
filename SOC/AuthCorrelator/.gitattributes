@@ -1,0 +1,3 @@
+*.sh text eol=lf
+/data/synthetic/** -text
+/reports/** -text

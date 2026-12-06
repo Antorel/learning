@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "is_synthetic": true,
+  "split": "test",
+  "seed": 43,
+  "duration_seconds": 86400,
+  "start": "2025-01-01T00:00:00Z",
+  "end": "2025-01-02T00:00:00Z",
+  "background_event_count": 2400,
+  "event_count": 2526,
+  "attack_event_count": 126,
+  "episode_count": 21
+}

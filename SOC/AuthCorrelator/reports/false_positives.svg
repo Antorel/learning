@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="851" viewBox="0 0 1080 851"><title>Ложные прогнозы за 24 часа</title><rect width="100%" height="100%" fill="white"/><g font-family="DejaVu Sans, Arial, sans-serif" fill="#202640">
+<text x="25" y="38" font-size="27" font-weight="700">Ложные прогнозы за 24 часа</text>
+<text x="25" y="72" font-size="18" font-weight="400">Полный test · абсолютные значения после подавления повторов · шкала 0–224</text>
+<rect x="26" y="96" width="18" height="18" rx="3" fill="#5740ac"/>
+<text x="53" y="112" font-size="18" font-weight="400">FP</text>
+<rect x="25" y="142" width="1020" height="1" rx="3" fill="#cbd1de"/>
+<text x="25" y="196" font-size="18" font-weight="600">S05 · Новый адрес</text>
+<rect x="310" y="158" width="650" height="19" rx="3" fill="#f1f3f8"/>
+<rect x="310" y="158" width="650.0" height="19" rx="3" fill="#5740ac"/>
+<text x="974" y="174" font-size="16" font-weight="400">224</text>
+<rect x="25" y="258" width="1020" height="1" rx="3" fill="#cbd1de"/>
+<text x="25" y="312" font-size="18" font-weight="600">S01/S06 · 30 с</text>
+<rect x="310" y="274" width="650" height="19" rx="3" fill="#f1f3f8"/>
+<rect x="310" y="274" width="8.71" height="19" rx="3" fill="#5740ac"/>
+<text x="974" y="290" font-size="16" font-weight="400">3</text>
+<rect x="25" y="374" width="1020" height="1" rx="3" fill="#cbd1de"/>
+<text x="25" y="428" font-size="18" font-weight="600">S02/S03 · Учётные записи</text>
+<rect x="310" y="390" width="650" height="19" rx="3" fill="#f1f3f8"/>
+<rect x="310" y="390" width="0.0" height="19" rx="3" fill="#5740ac"/>
+<text x="974" y="406" font-size="16" font-weight="400">0</text>
+<rect x="25" y="490" width="1020" height="1" rx="3" fill="#cbd1de"/>
+<text x="25" y="544" font-size="18" font-weight="600">S04 · Серия и успех</text>
+<rect x="310" y="506" width="650" height="19" rx="3" fill="#f1f3f8"/>
+<rect x="310" y="506" width="0.0" height="19" rx="3" fill="#5740ac"/>
+<text x="974" y="522" font-size="16" font-weight="400">0</text>
+<rect x="25" y="606" width="1020" height="1" rx="3" fill="#cbd1de"/>
+<text x="25" y="660" font-size="18" font-weight="600">S01/S06 · 900 с</text>
+<rect x="310" y="622" width="650" height="19" rx="3" fill="#f1f3f8"/>
+<rect x="310" y="622" width="8.71" height="19" rx="3" fill="#5740ac"/>
+<text x="974" y="638" font-size="16" font-weight="400">3</text>
+<rect x="25" y="722" width="1020" height="1" rx="3" fill="#cbd1de"/>
+<text x="25" y="776" font-size="18" font-weight="600">S07 · Разные адреса</text>
+<rect x="310" y="738" width="650" height="19" rx="3" fill="#f1f3f8"/>
+<rect x="310" y="738" width="0.0" height="19" rx="3" fill="#5740ac"/>
+<text x="974" y="754" font-size="16" font-weight="400">0</text>
+</g></svg>

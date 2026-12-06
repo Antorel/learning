@@ -1,0 +1,20 @@
+[server]
+address = "127.0.0.1"
+port = 8765
+headless = false
+
+[browser]
+serverAddress = "127.0.0.1"
+serverPort = 8765
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "dark"
+backgroundColor = "#171920"
+secondaryBackgroundColor = "#222530"
+textColor = "#e9e8f1"
+primaryColor = "#ad8aff"
+font = "sans serif"

@@ -1,0 +1,59 @@
+title: 'Неудачный вход'
+id: '8dbe808c-941e-43ee-9c21-000000000001'
+name: auth_failure
+taxonomy: authcorrelator
+logsource:
+    category: authentication
+detection:
+    selection:
+        outcome: 'failure'
+    condition: selection
+---
+title: 'Успешный вход'
+id: '8dbe808c-941e-43ee-9c21-000000000002'
+name: auth_success
+taxonomy: authcorrelator
+logsource:
+    category: authentication
+detection:
+    selection:
+        outcome: 'success'
+    condition: selection
+---
+title: 'Неудачный удалённый интерактивный вход Windows'
+id: '8dbe808c-941e-43ee-9c21-000000000003'
+name: windows_remote_failure
+taxonomy: authcorrelator
+description: 'Одиночный отказ Windows с LogonType 10.'
+level: low
+tags:
+    - attack.credential_access
+    - attack.t1110
+logsource:
+    product: windows
+    service: security
+detection:
+    selection:
+        original_event_id: 4625
+        logon_type: 10
+        outcome: 'failure'
+    condition: selection
+---
+title: 'Успешный вход с нового источника'
+id: '8dbe808c-941e-43ee-9c21-000000000004'
+name: new_source_success
+taxonomy: authcorrelator
+description: 'Успешный вход известной учётной записи с адреса, отсутствующего в её недавней истории.'
+level: medium
+tags:
+    - attack.initial_access
+    - attack.t1078
+logsource:
+    category: authentication
+detection:
+    selection:
+        outcome: 'success'
+    condition: selection
+x-authcorrelator-profile:
+    warmup: 5m
+    retention: 2h

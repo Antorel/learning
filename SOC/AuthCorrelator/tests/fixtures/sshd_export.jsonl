@@ -1,0 +1,5 @@
+{"source":"journal","cursor":"demo-cursor-001","timestamp":"2025-01-01T09:10:02.100000Z","hostname":"ubuntu-lab.example.invalid","message":"Accepted publickey for demo-user from 2001:db8::10 port 49922"}
+{"source":"journal","cursor":"demo-cursor-002","timestamp":"2025-01-01T09:09:00Z","hostname":"ubuntu-lab.example.invalid","message":"Failed password for invalid user unknown-user from 198.51.100.20 port 49923"}
+{"source":"auth.log","pid":214,"timestamp":"2025-01-01T09:10:00Z","hostname":"kali-lab.example.invalid","message":"Accepted keyboard-interactive/pam for demo-user from 203.0.113.3 port 49924"}
+{"source":"journal","cursor":"demo-cursor-003","timestamp":"2025-01-01T09:08:00Z","hostname":"ubuntu-lab.example.invalid","message":"Invalid user unknown-user from 198.51.100.20 port 49923"}
+{"source":"journal","cursor":"demo-cursor-004","timestamp":"2025-01-01T09:12:00Z","hostname":"ubuntu-lab.example.invalid","message":"Failed password for demo-user"}

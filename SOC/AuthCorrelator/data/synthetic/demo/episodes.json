@@ -1,0 +1,355 @@
+[
+  {
+    "attack_id": "b1894c6f-87b9-5653-bee6-3d02e6ef4e6b",
+    "scenario": "S07",
+    "mitre_ids": [
+      "T1110.001"
+    ],
+    "start": "2025-01-01T00:07:36Z",
+    "end": "2025-01-01T00:07:56Z",
+    "event_ids": [
+      "96c5aca0-8580-5eba-9519-24e937102a34",
+      "6a6c67eb-09b3-5538-b0f1-b8eaf6d46bcc",
+      "a0f76c42-00fb-5f39-b04e-91efb54176df",
+      "d5be0881-5718-5e91-806e-37ae05ddaed2",
+      "cb2b42f8-fc9a-5423-8317-dda37543adb5"
+    ]
+  },
+  {
+    "attack_id": "fc496d8e-e59d-522f-8048-e9df912a6984",
+    "scenario": "S03",
+    "mitre_ids": [
+      "T1110.004"
+    ],
+    "start": "2025-01-01T00:12:22Z",
+    "end": "2025-01-01T00:12:42Z",
+    "event_ids": [
+      "285eeaac-996e-5139-8d59-e557470c1679",
+      "d8a3efe4-f82e-5c77-b045-49a555b77f7a",
+      "dd4eedc9-93cc-5c90-b9f4-175372436d2d",
+      "6327f3a1-bfbb-56c9-94b7-1cd14bd48134",
+      "a49feeb4-6cf7-5d1e-b8c1-212f1a185a89"
+    ]
+  },
+  {
+    "attack_id": "e2086b4c-e4e8-59f7-aa9e-aa7dd2a892e4",
+    "scenario": "S06",
+    "mitre_ids": [
+      "T1110.001"
+    ],
+    "start": "2025-01-01T00:17:37Z",
+    "end": "2025-01-01T00:25:37Z",
+    "event_ids": [
+      "b3b3cff2-55a5-585b-b945-3b45c3742977",
+      "799dd7fd-2b5f-5d8f-bac3-49cd927914cc",
+      "c46c0d22-75aa-518a-8ade-e324ac20a59d",
+      "658a9225-7651-59aa-89ab-040ca56dbab5",
+      "cd766552-48fd-533c-8d88-29e3d8f8863e"
+    ]
+  },
+  {
+    "attack_id": "c92b625c-9d64-5064-895e-ae962b319f84",
+    "scenario": "S03",
+    "mitre_ids": [
+      "T1110.004"
+    ],
+    "start": "2025-01-01T00:22:02Z",
+    "end": "2025-01-01T00:22:27Z",
+    "event_ids": [
+      "d0abeb9e-0d97-53d7-919a-d29d4524f63c",
+      "58fd52a9-263c-5bb8-9074-553ba4977e1d",
+      "9be96fc4-12eb-599c-b8a0-66510e5acd93",
+      "5020bc54-195e-547d-b89c-75c018940b82",
+      "cff6e4bb-e66d-5a7b-99c5-69f810e5126e",
+      "15cddace-6078-5fe8-a8c5-ed550b7b5213"
+    ]
+  },
+  {
+    "attack_id": "bdaba971-2c44-5173-bb03-5cfccf5677c7",
+    "scenario": "S04",
+    "mitre_ids": [
+      "T1110.001",
+      "T1078"
+    ],
+    "start": "2025-01-01T00:25:50Z",
+    "end": "2025-01-01T00:26:14Z",
+    "event_ids": [
+      "85423a18-9aa6-58fa-9c44-5bdf59530bee",
+      "b63e3083-d476-5508-a31b-f65e4d75d099",
+      "aa4b7c65-e697-5c86-8a75-70f59db65375",
+      "3bfc4953-9565-5df7-b729-187688d38806",
+      "492f61e4-18b1-5a0d-8ae4-06b18232e824",
+      "697316b1-aad9-54a5-b93c-d32306cb62b2",
+      "91b5e725-a00b-5d0f-ae8b-ad43c478df75"
+    ]
+  },
+  {
+    "attack_id": "b7a016a6-2238-5607-b34f-8ec55d6031c6",
+    "scenario": "S07",
+    "mitre_ids": [
+      "T1110.001"
+    ],
+    "start": "2025-01-01T00:33:30Z",
+    "end": "2025-01-01T00:34:00Z",
+    "event_ids": [
+      "28b07794-da94-512d-a89b-df524f573766",
+      "d5991e6f-1ec7-5eb7-b40b-69a08daac940",
+      "ebc5baf7-7eb2-5f90-8d68-4d79468a6fd7",
+      "c49523bd-0553-5efb-81ac-d8bd76f1e1ef",
+      "49de4858-2868-50b0-be4a-71273c687de0",
+      "49e85448-6af5-5e38-a81e-33981a203dd8",
+      "fe9f33bc-eedf-5f17-942c-a3fa56159a3a"
+    ]
+  },
+  {
+    "attack_id": "648240b7-6b1b-53b4-ba0f-f42a52f2ee97",
+    "scenario": "S06",
+    "mitre_ids": [
+      "T1110.001"
+    ],
+    "start": "2025-01-01T00:36:35Z",
+    "end": "2025-01-01T00:46:35Z",
+    "event_ids": [
+      "4ad16d4f-9c5a-5177-a239-ff51d0c5465f",
+      "fe886760-9ad4-53d4-a7cc-bce7b78d06d4",
+      "5dee81fe-2ba7-51e0-a622-ba4e128ab2bf",
+      "1c321c90-722b-508c-a8df-7f64023e2e4c",
+      "2d6d8f21-93ee-5218-a565-85af17301776",
+      "f48e49ae-0806-5492-83e9-24c3215e40a7"
+    ]
+  },
+  {
+    "attack_id": "04716b8e-0acc-54e2-b6ab-ed19d6c6d39a",
+    "scenario": "S05",
+    "mitre_ids": [
+      "T1078"
+    ],
+    "start": "2025-01-01T00:40:34Z",
+    "end": "2025-01-01T00:40:34Z",
+    "event_ids": [
+      "9e02b979-0cae-5024-bed2-7b712792a27b"
+    ]
+  },
+  {
+    "attack_id": "5ac7c0e9-e853-5861-a337-61a7277dcef0",
+    "scenario": "S02",
+    "mitre_ids": [
+      "T1110.003"
+    ],
+    "start": "2025-01-01T00:46:04Z",
+    "end": "2025-01-01T00:46:25Z",
+    "event_ids": [
+      "66bafbcd-2a28-5cdb-919a-022dcb9c2922",
+      "7d35efc8-4807-5c7d-92ae-81288768438b",
+      "24d34a15-af62-54c2-83a2-3a4ada4bfc53",
+      "b85868b9-f439-5825-82cd-846233dcb2f5",
+      "ce92d348-bb6d-5e64-8a06-95f1d68dbb94",
+      "52ed2b7a-0ad3-5982-9109-968490adda5d",
+      "721c2731-e66e-59b0-9e4b-45b3871ad6e3",
+      "f165be44-da37-5ef1-8e7b-ec3c87ca59e0"
+    ]
+  },
+  {
+    "attack_id": "35f80dca-bfd6-56fc-ba31-7d430d2e0397",
+    "scenario": "S04",
+    "mitre_ids": [
+      "T1110.001",
+      "T1078"
+    ],
+    "start": "2025-01-01T00:49:40Z",
+    "end": "2025-01-01T00:50:00Z",
+    "event_ids": [
+      "d210e060-0dc9-51de-89bc-dcfdf738861c",
+      "1ddf5a68-be95-5732-a18a-c04f1604a727",
+      "300944ff-ab7e-5dc5-bfa4-18b001c71391",
+      "e053eb12-fca3-5dbe-991b-ac3dac3015af",
+      "5b87886d-3f64-5407-a1bb-d6cc5bcabbae",
+      "c51c68a5-09fd-5e90-92eb-50914a228158"
+    ]
+  },
+  {
+    "attack_id": "d48ec625-2a75-53e9-bb66-062c8e8ded8d",
+    "scenario": "S05",
+    "mitre_ids": [
+      "T1078"
+    ],
+    "start": "2025-01-01T00:57:08Z",
+    "end": "2025-01-01T00:57:08Z",
+    "event_ids": [
+      "592c0b28-c2ea-5a95-8e8d-9fa57f3ebc37"
+    ]
+  },
+  {
+    "attack_id": "e0f1a614-21cc-550c-9698-966bae7b6d34",
+    "scenario": "S04",
+    "mitre_ids": [
+      "T1110.001",
+      "T1078"
+    ],
+    "start": "2025-01-01T01:02:25Z",
+    "end": "2025-01-01T01:02:53Z",
+    "event_ids": [
+      "5b55508d-b69b-518c-930e-b894935ac1d9",
+      "c2e37490-0489-5573-aa48-fbb841827853",
+      "6fa6f687-bd10-5616-9604-1512160b0136",
+      "ba49c614-a292-549f-9877-55497e30d1ff",
+      "53f3a8f0-8e36-5ba1-8dc6-8b3ca0dd2aaa",
+      "922a6a10-116c-565e-bb8d-8ed9c74823b5",
+      "0086fafc-287c-5a3a-a02c-b3f02fff845f",
+      "3107e2d5-7e12-57ee-b5b9-d7236f1abcbf"
+    ]
+  },
+  {
+    "attack_id": "ea70972e-6f21-566e-8677-d20e967dd280",
+    "scenario": "S02",
+    "mitre_ids": [
+      "T1110.003"
+    ],
+    "start": "2025-01-01T01:04:47Z",
+    "end": "2025-01-01T01:05:15Z",
+    "event_ids": [
+      "036e58dc-6dde-573d-acbb-1ab16e2cb749",
+      "63efc8b9-46fb-56cb-8ba5-535533aca657",
+      "672ae80f-a2bc-5d61-a738-d70644a09f8b",
+      "08a62e97-06eb-505a-a00b-ee503d52b177",
+      "22ea0479-bffe-5f05-84c7-7c54ca3dbf57",
+      "f9c6d090-9f21-5cbc-a6d6-ec6828cb199a",
+      "3d3c80d3-909b-5664-978d-5b9b250b698a",
+      "2c5dbaaf-7160-5124-968c-d5077420f1ca"
+    ]
+  },
+  {
+    "attack_id": "8aa2516c-fdc2-5133-8a41-e9d5cb2965ba",
+    "scenario": "S01",
+    "mitre_ids": [
+      "T1110.001"
+    ],
+    "start": "2025-01-01T01:11:42Z",
+    "end": "2025-01-01T01:12:10Z",
+    "event_ids": [
+      "c784696c-8a6b-59b4-82ba-f410aa4f0f10",
+      "5d062c8c-57fa-5b4a-9476-a1ff9e732392",
+      "0e4becb8-8d6e-509e-ba56-4e74571fb9df",
+      "9347124d-f97f-5d40-bd69-011322381244",
+      "915c265d-f7e3-59b8-8776-19711864de9d",
+      "dd280715-f29d-514a-be9c-39e83ed6f5e6",
+      "58f58fe5-61e6-547b-aba3-e63bc97d0515",
+      "783a97b5-9d40-5ab0-9c36-3648b142f7aa"
+    ]
+  },
+  {
+    "attack_id": "16700ad8-7d6e-5c8d-92a3-d1535993b52a",
+    "scenario": "S07",
+    "mitre_ids": [
+      "T1110.001"
+    ],
+    "start": "2025-01-01T01:12:27Z",
+    "end": "2025-01-01T01:13:02Z",
+    "event_ids": [
+      "b27d9eec-57f1-5417-ad59-4d630a06107f",
+      "ddb72feb-f9d8-5ded-8a1b-29d15819de49",
+      "a6180e70-ec3f-580b-992b-e551a767912a",
+      "56feea4c-5499-5c1a-b8de-6d09cb24abcc",
+      "4a9a7f15-1a16-515c-b260-d168266cff99",
+      "ae5079b3-3fbe-5f92-869b-0505a6aa3ab3",
+      "d0b0491d-4714-551e-8fb5-fae172542f12",
+      "1f2de488-bc50-5cca-9abc-0c8973b56098"
+    ]
+  },
+  {
+    "attack_id": "6f12435f-0d28-5b43-9c56-61688445c41a",
+    "scenario": "S01",
+    "mitre_ids": [
+      "T1110.001"
+    ],
+    "start": "2025-01-01T01:20:27Z",
+    "end": "2025-01-01T01:20:43Z",
+    "event_ids": [
+      "afc16d5a-d401-5564-a097-f51fa4bd6c29",
+      "019ae965-2002-511f-8176-c7e2d6ffee70",
+      "0155971b-5073-593a-aee1-87242b8b8de3",
+      "9b7d0f29-a20e-5fd5-8017-9a2fbbb23829",
+      "85761656-fac7-5c2d-aea2-b9d9e5ef636d"
+    ]
+  },
+  {
+    "attack_id": "4d90d0c9-e893-573e-bcce-503d90ed631d",
+    "scenario": "S06",
+    "mitre_ids": [
+      "T1110.001"
+    ],
+    "start": "2025-01-01T01:23:01Z",
+    "end": "2025-01-01T01:31:01Z",
+    "event_ids": [
+      "cca0da1f-7ee7-5daf-a838-69471306d589",
+      "adc8a08f-ab3a-5f3d-b40f-d554f9adc5a1",
+      "f15f5021-5121-5888-aed3-167602b9dd70",
+      "5636b8ba-4624-5e8d-9586-ab67445c0594",
+      "d8cf4eac-18a0-5739-9ae6-a064690bd32c"
+    ]
+  },
+  {
+    "attack_id": "51a2c0e7-c1fb-5e90-824b-1c0dfed8aefd",
+    "scenario": "S03",
+    "mitre_ids": [
+      "T1110.004"
+    ],
+    "start": "2025-01-01T01:30:36Z",
+    "end": "2025-01-01T01:30:56Z",
+    "event_ids": [
+      "25237baa-57ff-5e7c-8a20-41da415c32d2",
+      "6cd44899-b4ca-53ce-98ec-bcdf48427461",
+      "7550f277-2333-5334-b389-453491ed6864",
+      "1f7784be-834b-5a92-a8a3-7d674cff0217",
+      "c2c07c66-5e41-5ca8-bff1-5f9ef4139425",
+      "9281099a-ece0-5eeb-ad91-cd965e178efd"
+    ]
+  },
+  {
+    "attack_id": "16f6594c-6329-5bbd-960e-e231e1ce1610",
+    "scenario": "S02",
+    "mitre_ids": [
+      "T1110.003"
+    ],
+    "start": "2025-01-01T01:32:17Z",
+    "end": "2025-01-01T01:32:45Z",
+    "event_ids": [
+      "a245da5c-aa07-5d8e-b6cb-48360cc3b2a0",
+      "0baf4509-2823-56f7-9210-21bdd4f4fa3a",
+      "8c98bf3d-be52-5a05-a127-68ebe8801bd6",
+      "717b0477-fcd2-5f39-b218-36252c36c8d4",
+      "2ce0e821-46cf-5356-810e-a4a14d2e4d15",
+      "25e8a891-3e1a-5826-8085-6db8c09926e3",
+      "4d1bde54-512e-5826-b7c3-794e290318eb",
+      "a8a1dfd9-44b7-5f7b-a0c9-2eaecf7e7262"
+    ]
+  },
+  {
+    "attack_id": "7df34c87-8624-5442-b6c3-82361ce6f832",
+    "scenario": "S05",
+    "mitre_ids": [
+      "T1078"
+    ],
+    "start": "2025-01-01T01:39:57Z",
+    "end": "2025-01-01T01:39:57Z",
+    "event_ids": [
+      "2422448b-05e8-5102-b004-585353dda49b"
+    ]
+  },
+  {
+    "attack_id": "5d868e85-befc-52d0-a741-be8b6ed42797",
+    "scenario": "S01",
+    "mitre_ids": [
+      "T1110.001"
+    ],
+    "start": "2025-01-01T01:45:19Z",
+    "end": "2025-01-01T01:45:35Z",
+    "event_ids": [
+      "b78a229d-b97d-5f14-94e3-2a5c8fe3c1c3",
+      "604a2b62-f6c3-5706-8968-3190bd03eca2",
+      "08d39772-8f6f-5431-8ae6-7654c62a436a",
+      "1593003c-d51d-58ec-856d-44c9e10ea128",
+      "05b78d8e-feb6-5fba-b015-36d6a79c0272"
+    ]
+  }
+]

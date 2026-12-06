@@ -1,0 +1,5 @@
+{"event_id":4624,"record_id":100,"timestamp":"2025-01-01T12:00:00.1234567+03:00","hostname":"win-lab.example.invalid","username":"учебный","source_ip":"-","logon_type":"2"}
+{"event_id":4625,"record_id":101,"timestamp":"2025-01-01T09:05:00Z","hostname":"win-lab.example.invalid","username":"demo-user","source_ip":"::ffff:192.0.2.7","logon_type":10}
+{"event_id":4625,"record_id":101,"timestamp":"2025-01-01T09:05:00+00:00","hostname":"WIN-LAB.example.invalid","username":"demo-user","source_ip":"::ffff:192.0.2.7","logon_type":10}
+{"event_id":4634,"record_id":102}
+{"event_id":4625,"record_id":103,"timestamp":"2025-01-01T09:05:00Z","hostname":"win-lab.example.invalid","username":"demo-user","source_ip":"not-an-ip","logon_type":3}

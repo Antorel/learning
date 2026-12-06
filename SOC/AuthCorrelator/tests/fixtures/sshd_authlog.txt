@@ -1,0 +1,5 @@
+Dec 31 22:59:59 kali-lab.example.invalid sshd[210]: Failed password for demo-user from 192.0.2.1 port 49000
+Dec 31 23:00:00 kali-lab.example.invalid sshd[211]: Failed password for invalid user unknown-user from 192.0.2.2 port 49001 ssh2
+2025-01-01T00:00:00.100001+00:00 kali-lab.example.invalid sshd-session[212]: Accepted publickey for demo-user from 2001:db8::10 port 49002 ssh2: ED25519 SHA256:DEMO_ONLY
+Jan  1 00:01:00 kali-lab.example.invalid sshd[213]: Connection closed by authenticating user demo-user 192.0.2.5 port 44607 [preauth]
+Jan  1 01:00:00 kali-lab.example.invalid sshd[214]: Accepted password for demo-user from 192.0.2.3 port 49003 ssh2

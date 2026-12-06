@@ -1,0 +1,5 @@
+streamlit>=1.60
+plotly
+pandas
+PyYAML
+pytest
