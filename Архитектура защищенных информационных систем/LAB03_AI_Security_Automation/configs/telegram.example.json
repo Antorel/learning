@@ -1,0 +1,26 @@
+{
+  "suricata": {
+    "min_level": 3,
+    "rule_ids": ["86601"],
+    "groups": ["ids", "suricata"],
+    "signature_ids": [],
+    "max_suricata_severity": 3
+  },
+  "wazuh": {
+    "min_level": 5,
+    "rule_ids": ["5710", "5712", "5716", "100001"],
+    "groups": ["sshd"]
+  },
+  "waf": {
+    "min_level": 5,
+    "rule_ids": ["100110", "100111", "100112", "100113"],
+    "groups": ["lab03_waf"]
+  },
+  "limits": {
+    "messages_per_minute": 6,
+    "duplicate_seconds": 240,
+    "max_attempts": 3,
+    "max_retry_wait_seconds": 8,
+    "request_timeout_seconds": 6
+  }
+}

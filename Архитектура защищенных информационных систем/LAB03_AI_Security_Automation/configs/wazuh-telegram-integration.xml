@@ -1,0 +1,12 @@
+<!-- LAB03 custom-telegram begin -->
+  <integration>
+    <name>custom-telegram</name>
+    <level>3</level>
+    <rule_id>86601,5710,5712,5716,100001,100110,100111,100112,100113</rule_id>
+    <alert_format>json</alert_format>
+  </integration>
+  <localfile>
+    <log_format>json</log_format>
+    <location>/var/ossec/logs/lab03-telegram-test.json</location>
+  </localfile>
+<!-- LAB03 custom-telegram end -->

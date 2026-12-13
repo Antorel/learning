@@ -1,0 +1,21 @@
+[Unit]
+Description=LAB03 ModSecurity audit normalizer
+After=lab03-waf.service
+
+[Service]
+Type=exec
+ExecStart=/usr/bin/python3 /usr/local/lib/lab03-waf-normalize.py
+Environment=LC_ALL=C
+UMask=0027
+Restart=on-failure
+RestartSec=2
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+PrivateNetwork=true
+NoNewPrivileges=true
+CapabilityBoundingSet=
+ReadWritePaths=/var/lib/lab03-waf-events
+
+[Install]
+WantedBy=multi-user.target

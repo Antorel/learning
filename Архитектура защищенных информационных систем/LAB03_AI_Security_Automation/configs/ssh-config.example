@@ -1,0 +1,18 @@
+Host lab-kali lab-wazuh lab-ubuntu
+    StrictHostKeyChecking yes
+    IdentitiesOnly yes
+
+Host lab-kali
+    HostName KALI_LAN_IP
+    User LAB_KALI_USER
+    IdentityFile ~/.ssh/lab03_ed25519
+
+Host lab-wazuh
+    HostName 192.168.10.50
+    User LAB_WAZUH_USER
+    ProxyJump lab-kali
+
+Host lab-ubuntu
+    HostName 192.168.10.60
+    User LAB_UBUNTU_USER
+    ProxyJump lab-kali

@@ -1,0 +1,6 @@
+<!-- LAB03 WAF agent begin -->
+  <localfile>
+    <location>/var/lib/lab03-waf-events/events.json</location>
+    <log_format>json</log_format>
+  </localfile>
+<!-- LAB03 WAF agent end -->

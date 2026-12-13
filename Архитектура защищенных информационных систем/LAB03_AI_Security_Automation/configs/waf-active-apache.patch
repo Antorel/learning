@@ -1,0 +1,25 @@
+--- a/apache2.conf
++++ b/apache2.conf
+@@ -11,5 +11,6 @@
+ LoadModule proxy_module "${LAB03_MODULES}/mod_proxy.so"
+ LoadModule proxy_http_module "${LAB03_MODULES}/mod_proxy_http.so"
++LoadModule headers_module "${LAB03_MODULES}/mod_headers.so"
+ LoadModule unique_id_module "${LAB03_MODULES}/mod_unique_id.so"
+ LoadModule security2_module "${LAB03_MODULES}/mod_security2.so"
+ 
+--- a/vhost.conf
++++ b/vhost.conf
+@@ -13,4 +13,5 @@
+     ErrorLog "/var/log/lab03-waf/error.log"
+-    CustomLog "/var/log/lab03-waf/access.log" "%a %t %m %>s %B %{UNIQUE_ID}e"
++    CustomLog "/var/log/lab03-waf/access.log" "%a %t %m %>s %B %{UNIQUE_ID}e %U"
++    Header always set X-Lab03-Transaction "%{UNIQUE_ID}e"
+     Include "/etc/apache2/lab03-waf/modsecurity-lab.conf"
+ </VirtualHost>
+--- a/modsecurity-lab.conf
++++ b/modsecurity-lab.conf
+@@ -1,3 +1,3 @@
+-SecRuleEngine DetectionOnly
++SecRuleEngine On
+ SecRuleInheritance On
+ SecRequestBodyAccess On
